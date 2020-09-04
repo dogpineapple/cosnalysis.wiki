@@ -9,7 +9,7 @@ Sukin.ly is an statistical analysis application dedicated to providing <visual> 
 
 
 ### Ingredients tier list organized by highest occurring ingredients
-- The idea for this functionality is to do a basic analysis of ingredients of all listed products and order each ingredient by ingredientFrequency / numOfProducts
+- The idea for this functionality is to do a basic analysis of ingredients of all listed products and order each ingredient by `ingredientFrequency / numOfProducts` or something similar
 
 - We'd like to show this data through using D3.
 - Future additions could include ingredient concentration ranking. 
