@@ -1,6 +1,6 @@
-Welcome to the sukin.ly wiki!
+Welcome to the Cosnalysis wiki!
 
-Sukin.ly is an statistical analysis application dedicated to providing <visual> results for your skincare routine composition.
+Cosnalysis is an statistical analysis application dedicated to providing <visual> results for your skincare routine composition.
 
 ### Functionalities 
 > Currently, the two functionalities that we would like to accomplish are: 
