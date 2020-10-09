@@ -1,11 +1,11 @@
 Welcome to the Cosnalysis wiki!
 
-Cosnalysis is an statistical analysis application dedicated to providing <visual> results for your skincare routine composition.
+Cosnalysis is a statistical analysis application dedicated to providing <visual> results for your skincare routine composition.
 
 ### Functionalities 
 > Currently, the two functionalities that we would like to accomplish are: 
-1. Show a ingredients tier list organized by highest occurring ingrediants. 
-2. Display the safety levels the ingredients in the routine. 
+1. Show an ingredients tier list organized by highest occurring ingredients. 
+2. Display the safety levels of the ingredients in the routine. 
 
 
 ### Ingredients tier list organized by highest occurring ingredients
